@@ -1,0 +1,4 @@
+The amino acid with the largest discrepancy in counts of the coding sequences and whole genome is the Stop Codon ("Stp").
+
+The triplets (TAA, TAG, TGA) randomly occur in all non-coding regions in the whole genome calculation leading to the huge discrepancy, 
+whereas the coding sequences have biologically functional stops, and stop codons are rare inside gene coding regions (it is present usually one per gene, at the end).

@@ -1,0 +1,9 @@
+#look at all the files (make_barplot1.py, make_barplot2.py, count_codons.py), and come up with a requirements.txt file that includes all the dependencies needed to run these scripts.
+
+pandas
+matplotlib
+numpy
+sys
+collections
+csv
+pip3
